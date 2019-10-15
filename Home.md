@@ -8,11 +8,11 @@ I have chosen to use React as an example and re-build the main functions through
 
 # Process
 https://github.com/pomber/didact
-[x] Clone didact and check if I can get it working
-[] Deconstruct that by following the articles
-[] Once it's back together, have a better understanding of how it works
-[] Create a concept and build basic functionality
-[] Add extra features
+- [x] 1. Clone didact and check if I can get it working
+- [ ] 2. Deconstruct that by following the articles
+- [ ] 3. Once it's back together, have a better understanding of how it works
+- [ ] 4. Create a concept and build basic functionality
+- [ ] 5. Add extra features
 
 ## 1. Clone didact and check if I can get it working
 ![Gif demo](https://i.gyazo.com/feccc88434a2214b7c9fd9875bcaf064.gif)
