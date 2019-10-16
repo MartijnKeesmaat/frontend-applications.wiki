@@ -20,6 +20,6 @@ Here is the process I set out to do.
 
 
 # Dilemma
-To really understand the framework and be able to create a clone that I would then use for the assignment, would take a long time. Another opportunity would be to simply don't use those features because most of them are not needed. However, this would result in something too simple and not challenging. It would defeat the purpose of this project.
+To really understand the framework and be able to create a clone that I would then use for the assignment, would take a long time. I estimated that I would run out of time before I could start on the actual assignment. Another opportunity would be to simply don't use those features because most of them are not needed. However, this would result in something too simple and not challenging. It would defeat the purpose of this project.
 
 In consultation with Laurens & Danny, we decided that a good alternative would be to use [Svelte](https://svelte.dev/). Mainly because Svelte is a brand new framework that doesn't have many examples to use as a guide. So you really need to understand how it works to create something of your own. On the side, I still want to look into the articles that explain the core of React.
