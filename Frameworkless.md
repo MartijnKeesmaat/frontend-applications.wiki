@@ -1,4 +1,4 @@
-I have had the opportunity to work with multiple frameworks in my own time or with companies. My reason for choosing a framework was mostly based on the opinions of others. "This is the new shiny thing you need" or "pff, you still use [insert old framework]?". Because of this, I learned jQuery before javascript and then made an attempt at Angular. After my experience with Angular, I went all the way back to the basics and learned Javascript the proper way. 
+I have had the opportunity to work with multiple frameworks on my own or with companies. My reason for choosing a framework was mostly based on the opinions of others. "This is the new shiny thing you need" or "pff, you still use [insert old framework]?". Because of this, I learned jQuery before javascript and then made an attempt at Angular. After my experience with Angular, I went all the way back to the basics and learned Javascript the proper way. 
 
 ### But how does it work?
 One of the problems I experienced is that I didn't really know why I should work with the new shiny framework.
