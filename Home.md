@@ -3,7 +3,7 @@
 - https://github.com/cmda-tt/course-19-20/blob/master/frontend-applications/assessment.md
 The goal of this I wanted to really understand how modern frameworks work. Instead of using a framework to do the heavy lifting, I wanted to find out what the parts go in a framework and why that is. What I found myself doing in the past is using frameworks just because it's the new hip thing. 
 
-# Why React
+# Why use React as an example?
 I have chosen to use React as an example and re-build the main functions through articles linked in the resources. A while ago I saw an article that React consists of a couple of well-written features. These features can be easily build by others. React can be built with few lines and is relatively simple compared to other libraries/frameworks
 
 # Process
@@ -16,6 +16,9 @@ https://github.com/pomber/didact
 
 ## 1. Clone didact and check if I can get it working
 ![Gif demo](https://i.gyazo.com/feccc88434a2214b7c9fd9875bcaf064.gif)
+
+
+# Dilemma
 
 
 # Recources
