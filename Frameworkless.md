@@ -3,7 +3,7 @@ I have had the opportunity to work with multiple frameworks on my own or with co
 ### But how does it work?
 One of the problems I experienced is that I didn't really know why I should work with the new shiny framework.
 
-A while ago I saw an [article of someone who explained that the principles of React weren't difficult to recreate](https://github.com/pomber/didact). Someone else created a clone of React in [160 lines of code](https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f).
+A while ago I saw an article of someone who explained that the [principles of React weren't difficult to recreate](https://github.com/pomber/didact). Someone else created a clone of React in [160 lines of code](https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f).
 
 To really understand how a framework works, I wanted to do the same. Using React as an example by using their features as an endpoint. The goal was to re-create React through the help of those articles.
 
