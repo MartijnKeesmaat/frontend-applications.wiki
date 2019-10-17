@@ -1,5 +1,5 @@
 # Video prototype
-![](https://i.gyazo.com/5c2705a976c646d7c8902bedb51b2484.gif)
+![](https://i.gyazo.com/a0709ab439210cd67698d4b670b485ab.gif)
 
 # Routing
 ![](https://i.gyazo.com/6844aa22954412ba7dd7b4b7d49175c5.gif)
