@@ -1,2 +1,3 @@
 - [Frameworkless](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Frameworkless)
 - [Concept](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept)
+- [Prototyping](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
