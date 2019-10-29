@@ -22,3 +22,10 @@ This view is the main part of the concept. The user can watch a video and is ask
 The result page is the conclusion of the site. Once you have watched the video's and taken the snapshots, you can view the result page. On this page, the user will watch a story. This story will be base on the data of the [NMVW organization](https://collectie.wereldculturen.nl/). Along with the data, you will see the snapshots you created before.
 
 ![Webp net-gifmaker (7)](https://user-images.githubusercontent.com/8048514/67691770-6ddfa380-f99f-11e9-81aa-255842603f31.gif)
+
+<br>
+<br>
+
+***
+
+**Next page**: [Features](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Features)
