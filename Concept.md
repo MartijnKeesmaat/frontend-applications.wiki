@@ -46,7 +46,7 @@ This concept has been presented to Cindy from the [NMVW](https://collectie.werel
 
 ***
 
-**Next page**: [Concept](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
+**Next page**: [Prototyping](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
 
 
 
