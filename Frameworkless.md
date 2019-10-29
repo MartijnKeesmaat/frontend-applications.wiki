@@ -29,4 +29,4 @@ In consultation with Laurens & Danny, we decided that a good alternative would b
 
 ***
 
-**Next page**: [Frameworkless](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Frameworkless)
+**Next page**: [Concept](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept)
