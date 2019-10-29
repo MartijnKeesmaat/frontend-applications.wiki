@@ -1,2 +1,20 @@
-You could write something about the framework you used. Why should you use Svelte? What are its benefits? You could show some of the Svelte features you implemented in your app.
+This document is used to write out my thoughts of frameworks. Why are they useful? Is there that is the best? What variables decide what framework you should use?
+
+Since I started working with frameworks one variable kept coming up.
+
+As the name says, frameworks offer a frame for you to work in. The first framework I worked with was Angular. Angular for me at the time was a major constraint. My javascript skills were lacking and I was mostly familiar with jQuery. I quickly stopped using Angular and went back to the basics. 
+
+Vue was the second framework I worked with after I learned the basics. I was able to use it features which at times seemed like magic. As fun as it was to work, I still felt constrained by the frame. Sometimes I just wanted to wrap my code in a conditional, for example. Which I couldn't do because of the Vue template. I could also be that my knowledge of Vue was lacking
+
+React was a breath of fresh air. I love how much of React is just Javascript. It's also less opinionated than the previous frameworks mentioned.
+
+Then there is Svelte. I was totally blown away when I first started writing some components and adding data to those. Within a couple of minutes, I had a grasp of how to work with it. Svelte makes React feel like Angular. Meaning it makes React seem to complex to work with. Svelte has a lot of similar features that are much easier to write for developers. It should also be faster since the code doesn't compile in the browser. 
+
+As great as Svelte has been so far, it does come with some drawbacks...
+
+After implementing the routes in my app I ran into a couple of problems. This concurred with two of the main flaws of Svelte. The first being the immaturity of Svelte which makes resolving bugs more difficult. There just isn't too much support on forums. The second problem of Svelte is also a strength.
+
+Svelte is the most unopinionated framework out there at the moment. This makes debugging more difficult. With Angular 2, for example, you use Typescript and Angular itself is very opinionated. So if you do something that doesn't work, you will know.
+
+
 
