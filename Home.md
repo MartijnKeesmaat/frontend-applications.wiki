@@ -1,4 +1,11 @@
-This wiki documents the progress of this project.
+> Perspective is a project for the frontend-applications course of the Amsterdam University of Applied Sciences
+
+The goal of the project is to dynamically display data with a front-end framework. My framework of choice is Svelte.
+
+My concept is based around the early photographers who were able to tell a story through imagery instead of sketching or the written word. I want to educate others by placing them behind the lens. The user can take snapshots of certain important moments in history. These snapshots will be combined with data from the Tropen Museum into a storytelling website.
+
+This wiki documents the progress of this project. It goes over the process through the stages of the concept, technical research, visual design, and prototype.
+
 
 ### Frameworkless
 Since I have had worked with multiple frameworks either on my own or for companies. My reason for choosing a framework was mostly based on the opinions of others. What I didn't know was how those frameworks really worked. 
