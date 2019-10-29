@@ -16,9 +16,9 @@ A while ago I saw an article of someone who explained that the [principles of Re
 
 
 ### Concept
-We had the opportunity to present our idea's to Cindy from the [NMVW](https://collectie.wereldculturen.nl/) organization. On the concept page, I document how I envisioned this project. 
+We had the opportunity to present our idea's to Cindy from the [NMVW](https://collectie.wereldculturen.nl/) organization. I talk about the inspiration that I had for the concept. Which came from a display in the [Tropen musuem](https://www.tropenmuseum.nl) of the first photographers which got to use images instead of the written word and illustrations. I want to present a similar experience through this project.
 
-**Page**: [Concept]((https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept))
+**Page**: [Concept](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept)
 
 
 ### Prototyping
