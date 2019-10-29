@@ -40,6 +40,7 @@ After the snapshots have been taken, you will see the result page. The stories o
 This concept has been presented to Cindy from the [NMVW](https://collectie.wereldculturen.nl/) organization. After the pitch, I received this feedback:
 > "It is a relevant topic that would suit schools well. It would serve as an education tool. It can also be related to fake news, with how people don't show the full picture" -- Paraphrased from Cindy
 
+**Next page**: [Concept](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept)
 
 
 
