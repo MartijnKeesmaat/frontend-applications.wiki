@@ -12,18 +12,23 @@ Since I have had worked with multiple frameworks either on my own or for compani
 
 A while ago I saw an article of someone who explained that the [principles of React weren't difficult to recreate](https://github.com/pomber/didact). Someone else created a clone of React in [160 lines of code](https://medium.com/@sweetpalma/gooact-react-in-160-lines-of-javascript-44e0742ad60f). I wanted to do the same, in order to really understand how a framework works. 
 
-[This page](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Frameworkless) documents how that went for me
+**Page**: [Framworkless](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Frameworkless) documents how that went for me
 
 
 ### Concept
-We had the opportunity to present our idea's to Cindy from the [NMVW](https://collectie.wereldculturen.nl/) organization. On the [concept page](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept),  I document how I envisioned this project. 
+We had the opportunity to present our idea's to Cindy from the [NMVW](https://collectie.wereldculturen.nl/) organization. On the concept page, I document how I envisioned this project. 
+
+**Page**: [Concept]((https://github.com/MartijnKeesmaat/frontend-applications/wiki/Concept))
 
 
 ### Prototyping
-Since this is a tech-based project, I decided to start with prototyping. So before I headed into the visual design, I created a minimalistic prototype. This page shows the [prototype](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
+Since this is a tech-based project, I decided to start with prototyping. So before I headed into the visual design, I created a minimalistic prototype. 
+
+**Page**: [prototype](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
 
 
 ### Design
-
+**Page**: [Design](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Design)
 
 ### Features
+**Page**: [Features](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Features)
