@@ -1,38 +1,12 @@
+After the concept was verified with Cindy, the collection manager of the NMVW organization, I started prototyping. I made the decision to dive straight into the code since this is a tech-based project. The goal of the prototype was to get familiar with Svelte since I wasn't familiar. I then proceeded to create a minimal version of the video snapshot feature and set up the routes.
+
 # Video prototype
-This is what the simplest version looks like of the video prototype. How this works is with 
+Here you see the simplest version of the video snapshot feature. Before I went to the design, I wanted to check if it was possible to create images from a video.
+
 ![](https://i.gyazo.com/a0709ab439210cd67698d4b670b485ab.gif)
 ![a0709ab439210cd67698d4b670b485ab](https://user-images.githubusercontent.com/8048514/67019070-62b58980-f0fc-11e9-82fc-b9b67feade4e.gif)
 
-
 # Routing
+Routing was one of the things I wanted to do early in the progress since it decides the structure of the project. I used a [plugin](https://github.com/EmilTholin/svelte-routing) to do this. After implementing the routes I ran into a couple of problems. This concurred with two of the main flaws of Svelte. The first being the immaturity of Svelte which makes resolving bugs more difficult. There just isn't too much support on forums. The second problem of Svelte is also a strength. Svelte is the most unopinionated framework out there at the moment. This makes debugging more difficult. With Angular 2, for example, you use Typescript and Angular itself is very opinionated. So if you do something that doesn't work, you will know.
+
 ![](https://i.gyazo.com/6844aa22954412ba7dd7b4b7d49175c5.gif)
-
-# SPARQLY
-- Title
-- Place name
-- Description
-- Image source
-
-
-```
-  PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-  PREFIX dc: <http://purl.org/dc/elements/1.1/>
-  PREFIX dct: <http://purl.org/dc/terms/>
-  PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
-  PREFIX edm: <http://www.europeana.eu/schemas/edm/>
-  PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-  SELECT ?cho ?title ?placeName ?description ?imageLink WHERE {
-    <https://hdl.handle.net/20.500.11840/termmaster7745> skos:narrower* ?place . #Ind0
-    ?place skos:prefLabel ?placeName .
-      
-    <https://hdl.handle.net/20.500.11840/termmaster16239> skos:narrower* ?cat . # Strijd en oorlog
-    # ?cat skos:prefLabel ?catLabel .
-    ?cho dct:spatial ?place ;
-    dc:type ?type ;
-    edm:isShownBy ?imageLink ;
-    dc:description ?description ;
-    dc:title ?title .
-    # FILTER langMatches(lang(?title), "ned")
-  }
-  LIMIT 30
-```
