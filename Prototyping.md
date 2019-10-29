@@ -14,3 +14,10 @@ After implementing the routes I ran into a couple of problems. This concurred wi
 Svelte is the most unopinionated framework out there at the moment. This makes debugging more difficult. With Angular 2, for example, you use Typescript and Angular itself is very opinionated. So if you do something that doesn't work, you will know.
 
 ![](https://i.gyazo.com/6844aa22954412ba7dd7b4b7d49175c5.gif)
+
+<br>
+<br>
+
+***
+
+**Next page**: [Design](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Design)
