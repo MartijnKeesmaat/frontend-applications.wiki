@@ -22,7 +22,7 @@ We had the opportunity to present our idea's to Cindy from the [NMVW](https://co
 
 
 ## Prototyping
-Since this is a tech-based project, I decided to start with prototyping. So before I headed into the visual design, I created a minimalistic prototype. 
+After the concept was verified with Cindy, the collection manager of the NMVW organization, I started prototyping. I made the decision to dive straight into the code since this is a tech-based project. The goal of the prototype was to get familiar with Svelte since I wasn't familiar. I then proceeded to create a minimal version of the video snapshot feature and set up the routes.
 
 **Page**: [prototype](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Prototyping)
 
