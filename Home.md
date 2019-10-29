@@ -28,7 +28,15 @@ Since this is a tech-based project, I decided to start with prototyping. So befo
 
 
 ### Design
+Once I had my minimal prototype, I started on the design. I wanted to keep the design phase as short as possible so I could focus more on the code.
+
+During my internship at Superhero Cheesecake I came across a site they made: evert45. This site shows how the life of someone shows his life through social media if he were to live during the second world war. It brings the events that happened years ago to the present. I really can appreciate how they presented those events and used that as inspiration for the visual design.
+
+The interactions are inspired by the first photographers. Those who were able to tell a story through imagery instead of sketching or the written word. I want to educate others by placing them behind the lens. The user can take snapshots of certain important moments in history. These snapshots will be combined with data from the Tropen Museum into a storytelling website.
+
 **Page**: [Design](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Design)
 
 ### Features
+This page documents the main features that are live in the final version. Which can be viewed here. After the concept and design phase, I kept updating the experience. I stripped and added elements mostly in the video view. The result page changed in the interactions.
+
 **Page**: [Features](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Features)
