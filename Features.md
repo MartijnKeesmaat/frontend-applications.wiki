@@ -16,7 +16,7 @@ These are the steps used to create this effect.
 4. subtract the radial gradient from the background
 5. position the gradient on mousemove
 
-The subtract work very similar to how it works in Photoshop. With photoshop you have access to blend-modes. Color, overlay, lighten, etc. The canvas API has access to similar features. If you use canvas it's called [globalCompositeOperation](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation). 
+The subtracting work very similar to how it works in Photoshop. With photoshop you have access to blend-modes. Color, overlay, lighten, etc. The canvas API has access to similar features. If you use canvas it's called [globalCompositeOperation](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation). 
 
 Here is a snippet used for adding the background and using the composite operation used for subtracting other layers.
 ```
@@ -27,9 +27,17 @@ ctx.globalCompositeOperation = "destination-out";
 
 ![output_bc4fXM](https://user-images.githubusercontent.com/8048514/67765414-60342780-fa4c-11e9-98b2-58d440409e06.gif)
 
+Then we move it via a `mousemove event listener`. 
 
+Every time the user moves its mouse, we paint a new frame on the canvas. Through the event, we pass to the function which is then used as the position for the radial gradient.
 
-
+```
+function drawOnMouseMove(e) {
+  const mouseX = parseInt(e.clientX - offsetX);
+  const mouseY = parseInt(e.clientY - offsetY);
+  drawSpotlight(mouseX, mouseY, spotSize);
+}
+```
 
 ## Snapshots
 ![89e2c58bcb7e7fcdbbf9d1d66f7ae356](https://user-images.githubusercontent.com/8048514/67623677-72358080-f828-11e9-8df8-6c20e2676cf0.gif)
