@@ -1,4 +1,4 @@
-This document is used to write out my thoughts of frameworks. Why are they useful? Is there that is the best? What variables decide what framework you should use?
+This document is used to write out my thoughts about the frameworks I've used in the past. Why are they useful? Is there one that is the best? I will focus mostly on Svelte since it is the framework of choice for this project.
 
 Since I started working with frameworks one variable kept coming up.
 
