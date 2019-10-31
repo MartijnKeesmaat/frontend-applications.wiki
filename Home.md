@@ -1,4 +1,4 @@
-> Perspective is a project for the frontend-applications course of the Amsterdam University of Applied Sciences
+> Perspective is a project created for the frontend-applications course of the Amsterdam University of Applied Sciences
 
 The goal of the project is to dynamically display data with a front-end framework. My framework of choice is Svelte.
 
