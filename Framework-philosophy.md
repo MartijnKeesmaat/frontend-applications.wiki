@@ -42,3 +42,11 @@ class App extends SvelteComponent {
 export default App;
 ```
 
+## Best starter framework
+Because most people are working for the first time with a framework, I was thinking what the best framework would be for most. I think we discard Angular right away because of its complexity. The learning curve of the Angular framework extends past these two weeks for people who have no experience with others.
+
+Then there is Svelte. Svelte is by far the easiest framework to work with. It's great for smaller projects like these. There is one problem, however. The community is too small for finding good support. If something breaks, you will probably have to find out yourself.
+
+Vue is a good option since it's fairly simple to start with. What I like about Vue is that there is some magic. Using things like the `v-bind` and displaying that on the page amazed the first seeing it. There is also a downside to this. The downside is that there can be too much magic. This can make the javascript feel go away.
+
+React to me is the best starter framework. It has the best balance of framework and javascript. It isn't as opinionated as other frameworks yet provides good value. The main reason for choosing to use React for your first framework is that you mostly write vanilla Javascript. Even if you were to switch to others, you still have a solid basis of Javascript knowledge.
