@@ -40,3 +40,8 @@ The interactions are inspired by the first photographers. Those who were able to
 This page documents the main features that are live in the final version. Which can be viewed here. After the concept and design phase, I kept updating the experience. I stripped and added elements mostly in the video view. The result page changed in the interactions.
 
 **Page**: [Features](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Features)
+
+## Framework philosophy
+This document is used to write out my thoughts about the frameworks I've used in the past. Why are they useful? Is there one that is the best? I will focus mostly on Svelte since it is the framework of choice for this project. Since I started working with frameworks one variable kept coming up...
+
+**Page**: [Framework philosophy](https://github.com/MartijnKeesmaat/frontend-applications/wiki/Framework-philosophy)
